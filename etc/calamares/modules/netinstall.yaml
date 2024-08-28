@@ -702,6 +702,14 @@
     - ly
     - xorg-xhost
     - xorg-xwayland
+- name: "Cosmic"
+  description: "Cosmic is a new desktop environment written in rust and iced by system76."
+  hidden: false
+  selected: false
+  expanded: false
+  critical: true
+  packages:
+    - cosmic
 - name: "CPU specific Microcode update packages"
   description: "Microcode update image for AMD and Intel CPU"
   hidden: false
